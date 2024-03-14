@@ -1,1 +1,2 @@
-The following technologies are used in our project: Kotlin in Android Studio for front-end, Python with FAST API for back-end, PostgreSQL relational database and REST API for connectivity between font-end and back-end. 
+## The following technologies are used in our project:
+Kotlin in Android Studio for front-end, Python with FAST API for back-end, PostgreSQL relational database and REST API for connectivity between font-end and back-end. 
