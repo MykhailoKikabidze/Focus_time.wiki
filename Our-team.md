@@ -1,1 +1,1 @@
-## We have three people on our team: Mykhailo Kikabizde, Illia Artemenko, Marina Didyk.
+### We have three people on our team: Mykhailo Kikabizde, Illia Artemenko, Marina Didyk.
